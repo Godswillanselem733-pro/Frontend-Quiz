@@ -1,0 +1,14 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+ 
+body{
+    height: 100vh;
+    background-color: rgba(53, 43, 138, 0.336)
+}
+ 
+.container {
+         
+}
